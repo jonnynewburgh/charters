@@ -1,0 +1,49 @@
+school_name,authorizer,year_opened,grade_span,curriculum_type,location_type,has_cmo,cmo_name,is_conversion,charter_end,years_to_renewal,ccrpi_24,ccrpi_23,ccrpi_avg,ppe_avg,fesr_stars,acad_proxy,fin_proxy,risk_score,ccrpi_desig
+Centennial Academy,APS,2014,ESMS,general,urban,0,,1,2029,3,78.4,70.6,74.8,19710.0,2.0,75,40,57.5,Meets
+George Walton Comprehensive High School,Cobb,1998,MSHS,general,suburban,0,,1,2028,2,92.7,93.4,94.1,9885.0,5.0,100,95,97.5,Exceeds
+Atlanta Classical Academy,APS,2014,K12,classical,urban,0,,0,2029,3,81.6,93.9,85.9,34452.0,2.5,100,65,82.5,Exceeds
+Atlanta Neighborhood Charter School (ES),APS,2001,ES,general,urban,0,,0,2026,0,87.9,77.6,83.2,21791.0,2.5,100,65,82.5,Exceeds
+Atlanta Neighborhood Charter School (MS),APS,2005,MSHS,general,urban,0,,0,2026,0,87.1,82.1,82.5,23010.0,2.5,100,65,82.5,Exceeds
+Charles R. Drew Charter School (ES),APS,2000,ES,general,urban,1,Purpose Built Schools,0,2027,1,93.8,92.0,94.1,22396.0,3.0,100,65,82.5,Exceeds
+Charles R. Drew Charter School (JA/SA),APS,2012,MSHS,general,urban,1,Purpose Built Schools,0,2027,1,76.1,80.3,79.2,29880.0,2.0,75,40,57.5,Meets
+KIPP Atlanta Collegiate,APS,2011,MSHS,general,urban,1,KIPP,0,2029,3,59.5,49.4,58.6,17146.0,1.0,50,20,35.0,Approaches
+KIPP Soul Academy,APS,2021,MSHS,general,urban,1,KIPP,0,2029,3,65.3,60.9,,,,75,,75.0,Meets
+KIPP Soul Primary,APS,2019,ES,general,urban,1,KIPP,0,2029,3,51.4,41.6,,16891.0,,50,,50.0,Approaches
+KIPP STRIVE Academy,APS,2009,MSHS,general,urban,1,KIPP,0,2029,3,63.0,64.8,69.5,16001.0,1.5,50,40,45.0,Approaches
+KIPP Strive Primary,APS,2014,ES,general,urban,1,KIPP,0,2029,3,56.4,64.8,65.0,13973.0,2.0,50,40,45.0,Approaches
+KIPP Vision,APS,2010,MSHS,general,urban,1,KIPP,0,2029,3,56.5,64.9,67.7,16115.0,1.5,50,40,45.0,Approaches
+KIPP Vision - Primary,APS,2014,ES,general,urban,1,KIPP,0,2029,3,61.1,60.6,66.3,14716.0,1.5,50,40,45.0,Approaches
+KIPP WAYS,APS,2003,MSHS,general,urban,1,KIPP,0,2029,3,56.4,55.6,60.5,15499.0,1.5,50,40,45.0,Approaches
+KIPP WAYS - Primary,APS,2014,ES,general,urban,1,KIPP,0,2029,3,47.8,62.5,63.1,14406.0,2.0,0,40,20.0,DNM
+The Kindezi School,APS,2010,ESMS,general,urban,1,Kindezi,0,2025,-1,59.3,63.3,62.6,22406.0,1.5,50,40,45.0,Approaches
+The Kindezi School Old 4th Ward,APS,2016,ESMS,general,urban,1,Kindezi,0,2025,-1,63.8,49.8,61.8,22497.0,1.5,50,40,45.0,Approaches
+Wesley International Academy,APS,2007,ESMS,language,urban,0,,0,2028,2,70.2,65.8,68.8,19585.0,1.5,75,40,57.5,Meets
+Westside Atlanta Charter School,APS,2013,ES,general,urban,0,,0,2028,2,78.1,80.8,79.5,19780.0,2.0,75,40,57.5,Meets
+Berrien Academy Performance Learning Center,Berrien,2004,MSHS,career,rural,0,,0,2025,-1,59.3,68.6,66.3,12927.0,2.5,50,65,57.5,Approaches
+Coastal Empire Montessori School,Chatham,2008,ES,montessori,urban,0,,0,2027,1,68.2,51.7,59.7,15393.0,1.0,75,20,47.5,Meets
+Oglethorpe Charter School,Chatham,1999,MSHS,general,urban,0,,0,2025,-1,64.7,59.3,65.9,12695.0,2.5,50,65,57.5,Approaches
+Savannah Classical Academy,Chatham,2013,ESMS,classical,urban,0,,0,2026,0,93.2,89.4,83.1,19982.0,2.5,100,65,82.5,Exceeds
+Savannah Classical Academy High School,Chatham,2013,MSHS,classical,urban,0,,0,2026,0,92.4,83.7,83.7,3007.0,4.5,100,95,97.5,Exceeds
+Susie King Taylor Community School,Chatham,2017,ESMS,general,urban,0,,0,2026,0,74.1,53.9,59.1,15417.0,1.0,75,20,47.5,Meets
+Tybee Island Maritime Academy,Chatham,2013,ES,project_based,suburban,0,,0,2025,-1,86.8,82.2,77.6,12969.0,2.5,100,65,82.5,Exceeds
+Utopian Academy for the Arts Elementary School,Clayton,2020,ES,arts,suburban,1,Utopian Academy,0,2025,-1,51.7,64.2,,,,50,,50.0,Approaches
+Utopian Academy for the Arts High School,Clayton,2022,MSHS,arts,suburban,1,Utopian Academy,0,2027,1,54.0,64.7,,,,50,,50.0,Approaches
+Utopian Academy for the Arts,Clayton,2014,MSHS,arts,suburban,1,Utopian Academy,0,2029,3,,,,,,,,,-
+DeKalb Agriculture Technology Environment,DeKalb,2005,ESMS,STEM,suburban,0,,0,2026,0,80.5,84.8,82.9,10727.0,4.5,100,95,97.5,Exceeds
+DeKalb PATH Academy,DeKalb,2002,MSHS,general,suburban,0,,0,2025,-1,67.3,72.8,73.6,10798.0,4.0,75,80,77.5,Meets
+DeKalb Preparatory Academy,DeKalb,2012,ESMS,general,suburban,0,,0,2029,3,62.3,55.5,62.3,12441.0,2.5,50,65,57.5,Approaches
+International Community School,DeKalb,2002,ES,language,suburban,0,,0,2029,3,71.9,82.4,77.0,12405.0,3.0,75,65,70.0,Meets
+Leadership Preparatory Academy,DeKalb,2010,ESMS,general,suburban,0,,0,2028,2,60.3,77.7,69.3,10996.0,3.0,50,65,57.5,Approaches
+Tapestry Public Charter School,DeKalb,2014,MSHS,general,suburban,0,,0,2027,1,69.8,66.0,67.7,18663.0,1.5,75,40,57.5,Meets
+The GLOBE Academy,DeKalb,2013,ESMS,language,suburban,0,,0,2028,2,83.5,80.7,86.1,9343.0,4.5,100,95,97.5,Exceeds
+The Museum School of Avondale Estates,DeKalb,2010,ESMS,project_based,suburban,0,,0,2027,1,85.9,84.6,83.1,15035.0,2.5,100,65,82.5,Exceeds
+Brighten Academy,Douglas,2006,ESMS,general,suburban,0,,0,2027,1,75.5,70.9,72.7,8551.0,4.0,75,80,77.5,Meets
+Amana Academy,Fulton,2005,ESMS,language,suburban,0,,0,2024,-2,87.0,84.7,87.8,13353.0,3.0,100,65,82.5,Exceeds
+Chattahoochee Hills Charter School,Fulton,2013,ESMS,general,rural,0,,0,2026,0,55.8,70.7,64.4,15083.0,1.5,50,40,45.0,Approaches
+Fulton Academy of Science and Technology (FAST),Fulton,2016,ESMS,STEM,suburban,0,,0,2026,0,80.0,91.7,85.8,14093.0,3.0,100,65,82.5,Exceeds
+Hapeville Charter Career Academy,Fulton,2004,MSHS,career,urban,0,,0,2025,-1,73.4,64.3,70.6,13216.0,2.5,75,65,70.0,Meets
+KIPP South Fulton Academy,Fulton,2003,MSHS,general,suburban,1,KIPP,0,2028,2,81.2,75.5,82.8,17045.0,2.5,100,65,82.5,Exceeds
+Skyview Charter School,Fulton,2016,MSHS,general,suburban,0,,0,2024,-2,11.1,12.3,,11918.0,,0,,0.0,DNM
+The Main Street Academy,Fulton,2010,ESMS,general,suburban,0,,0,2028,2,73.7,68.8,69.3,12727.0,2.5,75,65,70.0,Meets
+Lake Oconee Academy,Greene,2007,K12,general,rural,0,,0,2029,3,85.6,86.9,84.4,13117.0,3.0,100,65,82.5,Exceeds
+New Life Academy of Excellence,Gwinnett,2011,ESMS,general,suburban,0,,0,2029,3,78.6,83.0,78.2,8491.0,4.0,75,80,77.5,Meets

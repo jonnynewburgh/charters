@@ -1,0 +1,942 @@
+--- Page 1 ---
+COMPREHENSIVE PERFORMANCE FRAMEWORK
+for State Charter School Evaluation
+Table Of Contents
+Overview: ...................................................................................................................................................... 2
+Purpose ..................................................................................................................................................... 2
+Section I: Academic Performance ................................................................................................................. 3
+Section I, Indicator 1: Grade Band Measures ........................................................................................... 4
+Section I, Indicator 2: Schoolwide Measures ............................................................................................ 5
+Calculation Methods ................................................................................................................................. 6
+Section II: Financial Performance ................................................................................................................. 7
+Section II, Indicator 1: Fiscal Viability........................................................................................................ 8
+Section II, Indicator 2: Fiscal Management & Oversight ......................................................................... 10
+Section III: Operational Performance ......................................................................................................... 12
+Section III, Indicator 1: Educational Program Compliance ...................................................................... 13
+Section III, Indicator 2: Governance, Ethics, And Transparency ............................................................. 15
+Section III, Indicator 3: Obligations To Students ..................................................................................... 17
+Section III, Indicator 4: Employer Obligations ......................................................................................... 19
+Section III, Indicator 5: School Environment ........................................................................................... 21
+Section III, Indicator 6: Additional And Continuing Obligations ............................................................. 23
+Data Sources Compiled ............................................................................................................................... 24
+
+--- Page 2 ---
+OVERVIEW:
+Comprehensive Performance Framework for State Charter Schools
+PURPOSE
+Quality charter school authorizers establish standards for school performance that are clear,
+quantifiable, rigorous, and attainable. The SCSC Performance Framework includes academic, financial,
+and organizational performance measures that establish expectations, guide practice, assess progress,
+and inform decision making over the course of the charter term and at renewal or revocation.
+The three areas of performance covered by the frameworks—academic achievement, financial
+management, and organizational compliance— correspond directly with the three components of a
+strong charter school application and are the three areas on which a charter school’s performance
+should be evaluated. In each of the three areas, the framework asks a fundamental question:
+• Academic Performance: Is the charter school offering students a better educational opportunity
+than they would otherwise receive at the traditional local school?
+• Financial Performance: Is the charter school fiscally viable and responsible?
+• Organizational Performance: Is the organization effective, compliant, and well-run?
+
+--- Page 3 ---
+SECTION I: ACADEMIC PERFORMANCE
+FUNDAMENTAL QUESTION
+Is the charter school offering students a better educational opportunity than they would otherwise
+receive at the traditional local school?
+INDICATORS
+To answer the above question, the SCSC uses performance metrics derived from:
+• the College and Career Readiness Performance Index (CCRPI), the statewide accountability tool.
+The CCRPI includes a content mastery component that assesses student proficiency and a
+progress component that uses student growth percentiles to assess student growth, among other
+measures. And from,
+• The Value-Added Model, a statistical predictive measure that considers a student’s individual
+characteristics and the school’s student body makeup.
+MEETING GOALS
+A state charter school can meet annual SCSC academic accountability standards by outperforming its
+comparison zone, the school/districts from which its students are zoned to attend, in terms of student
+achievement or growth as measured by CCRPI Content Mastery, CCRPI Progress, CCRPI Grade Band Score,
+or Value-Added Model impact scores.
+A state charter school only needs to outperform one of the comparison zones [schools or district(s)] on
+Indicator 1, Grade Band Measures, or one of the measures included in Indicator 2, Schoolwide Measures,
+not both, in order to receive an overall Meets designation for a given year.
+SECTION I: OVERALL DETERMINATION OF COMPLIANCE
+As measured by the indicators and measures set forth in this section, is the school meeting academic
+performance standards?
+SCORING CATEGORIES:
+Exceeds Standards Outperforms its comparison zone by 10 or points
+Meets Standards Outperforms its comparison zone
+Approaches Standards Performs as well as its comparison zone
+Varied Performance Performance varies across grade bands
+Does Not Meet Standards Performs below its comparison zone
+
+--- Page 4 ---
+INDICATOR PERFORMANCE
+SECTION I, INDICATOR 1: GRADE BAND MEASURES
+All state charter schools must demonstrate their ability to positively impact students’ academic
+performance either through high levels of achievement or growth across all grade bands served.
+Designation
+Measure Explanation
+Earned
+Exceeds Standard:
+The state charter school’s score is 10 or more points higher than the
+comparison zone [the schools/districts from which its students are
+CCRPI Content Mastery
+zoned to attend] on any one or combination of the academic
+measures in all grade bands served.
+Meets Standard:
+The state charter school’s score is 1 to 9 points higher than the
+CCRPI Progress comparison zone [the schools/districts from which its students are
+zoned to attend] on any one or combination of the academic
+measures in all grade bands served.
+Approaches Standard:
+The state charter school’s score is no more than 2 points below the
+i.e. MEETS
+CCRPI Grade Band comparison zone [the schools/districts from which its students are
+zoned to attend] on any one or combination of the academic
+measures in all grade bands served.
+Varied Standard:
+The state charter school’s score is at least one point higher in one
+grade band and is more than 2 points below in the other grade
+band(s) served or vice versa. In other words, the school earns a
+Value-Added Model Meets in one grade band(s) and Does Not Meet in the other(s).
+Does Not Meet Standard:
+The state charter school’s score is below the comparison zone [the
+schools/districts from which its students are zoned to attend] on any
+one or combination of academic measures in all grade bands served.
+
+--- Page 5 ---
+SECTION I, INDICATOR 2: SCHOOLWIDE MEASURES
+All state charter schools must demonstrate their ability to positively impact students’ academic
+performance either through high levels of achievement or growth across all students served.
+Designation
+Measure Explanation
+Earned
+Exceeds Standard:
+The state charter school’s score is 10 or more points higher than the
+• CCRPI Content Mastery-
+i.e. MEETS comparison zone [the schools/districts from which its students are
+Whole School Score
+zoned to attend] on any one of the schoolwide academic measures.
+Meets Standard:
+The state charter school’s score is 1 to 9 points higher than the
+comparison zone [the schools/districts from which its students are
+zoned to attend] on any one of the schoolwide academic measures.
+• CCRPI Progress-
+Whole School Score
+Approaches Standard:
+The state charter school’s score is no more than 2 points below the
+comparison zone [the schools/districts from which its students are
+zoned to attend] on any one of the schoolwide academic measures.
+Does Not Meet Standard:
+• CCRPI Grade Band-
+The state charter school’s score is more than 2 points below the
+Whole School Score
+comparison zone [the schools/districts from which its students are
+zoned to attend] on any of the schoolwide academic measures.
+
+--- Page 6 ---
+CALCULATION METHODS
+Score Calculation Explained
+This score is calculated based on the proportion of students the state charter school
+enrolls from each district served. If a school serves a single district, it is compared to
+that district’s score because 100% of students enrolled in the state charter school
+are zoned to attend that district. However, if a state charter school serves multiple
+districts or has a statewide attendance zone, a weighted comparison score is
+District Comparison Zone Score generated based on the proportion of students the state charter school enrolls from
+each district. For instance, if a state charter school enrolls 80% of its students from
+District A and 20% from District B, then the comparison score will comprise 80% of
+District A’s CCRPI score and 20% of District B’s CCRPI score. The SCSC uses the GaDOE
+Data Collections Student Record report to determine district enrollment
+proportions.
+This score is calculated based on the proportion of students the state charter school
+enrolls from each local school attendance zone served. The student-level address
+element in the GaDOE Data Collections Student Record report is used to determine
+which school each student enrolled in a state charter school is zoned to attend [the
+School Comparison Zone Score
+school the student would attend if they were not enrolled in the charter school]. The
+SCSC weights those schools’ CCRPI scores based on the proportion of students
+enrolled. This is the same process that is used to generate the District Comparison
+Zone Scores, just at the more granular, school level.
+This score is calculated based on the proportion of students the state charter school
+enrolls in each grade band served. For instance, if a state charter school serves
+grades K-8 and enrolls 60% of its students in the elementary grade band and 40% of
+its students in the middle-grade band, then the Whole School Score is 60% of the
+Whole School Score school’s elementary school score plus 40% of the school’s middle school score. The
+state charter school’s score is then compared to the same weighting of the District
+Comparison Zone Score and the School Comparison Zone Score. For state charter
+schools that serve across grade bands, this measure seeks to determine whether, as
+a whole, the school is providing a better opportunity for most students.
+This score is calculated using the CCRPI Scoring by Component data file published by
+GaDOE annually and by following the grade band score calculation methodology as
+described in the 2019 CCRPI Calculation Guide1. Specifically, each CCRPI Component
+is weighted and combined into an overall score by grade band. The table below
+displays the weights by component and grade band.
+CCPRI Grade Band Score
+All scores are calculated to the nearest whole number.
+1 The 2018-2019 school year was the last year that GaDOE calculated overall school scores.
+
+--- Page 7 ---
+SECTION II: FINANCIAL PERFORMANCE
+FUNDAMENTAL QUESTION
+Is the charter school fiscally viable and responsible?
+INDICATORS
+To answer whether the school is fiscally viable, the SCSC assesses a state charter school’s performance on
+both near-term financial health and long-term financial sustainability measures using data derived from
+each school’s independent financial audit. Near-term measures are designed to depict the school’s
+financial position and viability in the upcoming year. Sustainability measures are used to determine a
+charter school’s ability to cover long-term obligations and control costs effectively over time.
+To answer whether the school is fiscally responsible, the SCSC assesses a state charter school’s
+performance on both fiscal management and oversight measures using data derived from annual
+monitoring practices and SCSC and GaDOE enrollment data collections. Fiscal management and oversight
+measures are used to evaluate a charter school’s ability to comply with relevant rules and laws, manage
+funds responsibly, and provide a more qualitative look at performance irrespective of near-term and long-
+term calculations.
+MEETING GOALS
+A state charter school can satisfy annual financial accountability requirements by earning at least 80 points
+across the near-term and sustainability measures and at least 80 points across the oversight and
+management measures. In other words, a state charter school must earn a “Meets Standards” designation
+on both Indicator 1 and Indicator 2 in order to receive an overall “Meets Financial Standards” designation
+for a given year. Indicators 1 and 2 are calculated separately, and both add up to 100 points independently.
+If a school earns below 70 points (a Does Not Meet rating) on both Indicator 1 and Indicator 2, it will be
+designated as “Does Not Meet” financial standards. Any other combination of points/ratings will result in
+an “Approaches Standards” designation in the financial section of the CPF for the given year.
+SECTION II: DETERMINATION OF COMPLIANCE
+As measured by the indicators and measures set forth in this section, is the school meeting financial
+performance standards?
+SCORING CATEGORIES:
+Meets Standards 80-100 points
+Approaches Standards 70-79 points
+Does Not Meet Standards 0-69 points
+
+--- Page 8 ---
+INDICATOR PERFORMANCE
+SECTION II, INDICATOR 1: FISCAL VIABILITY
+NEAR-TERM MEASURES
+Measure 1a, Current Ratio (Working Capital Ratio): Current assets divided by current liabilities Points
+Does the school have the ability to cover short-term financial obligations? Available
+Meets Standard:
+15
+• Current Ratio is greater than 1.0
+Approaches Standard:
+10
+• Current Ratio is between 0.9 and 1.0 or equal to 1.0
+Does Not Meet Standard:
+• Current Ratio is less than or equal to 0.9 0
+Measure 1b, Unrestricted Days Cash: Unrestricted Cash divided by (Total Expenses/365) Points
+Does the school maintain an appropriate balance of cash on hand? Available
+Meets Standard:
+20
+• Days Cash is greater than 60 days
+Approaches Standard:
+10
+• Days Cash is between 15 and 60 days
+Does Not Meet Standard:
+• Days Cash is less than 15 Days Cash 0
+Measure 1c, Annual Debt to Income : Total Annual Debt Payments (Debt Service) / Total Revenue Points
+Does the school have enough income to cover short-term debt payments? Available
+Meets Standard:
+20
+• Annual Debt to Income is below 5 percent
+Approaches Standard:
+10
+• Annual Debt to Income is between 5 and 15 percent
+Does Not Meet Standard:
+0
+• Annual Debt to Income is above 15 percent
+Measure 1d, Default Points
+Is the school repaying debts in a timely manner? Available
+Meets Standard:
+• School is not in default of loan covenant(s) or delinquent with debt service payments nor 10
+does the school have any outstanding debt
+Does Not Meet Standard:
+• School is in default of loan covenant(s), is delinquent with debt service payments or the 0
+school has any outstanding debt
+SUSTAINABILITY MEASURES
+Measure 1e, Efficiency Margin: (Change in Net Assets+Change in Pension Related Accts) divided by
+Points
+Total Revenues
+Available
+Does the school manage costs appropriately?
+Meets Standard:
+15
+• Aggregated Three-Year Efficiency Margin is greater than 0.
+Approaches Standard:
+10
+• Aggregated Three-Year Efficiency Margin is between -.01 and -10 percent
+
+--- Page 9 ---
+Does Not Meet Standard:
+0
+• Aggregated Three-Year Efficiency Margin is less than -10 percent
+Measure 1f, Debt to Asset Ratio: (Total Liabilities-Deferred Pension Liability) divided by Total Assets Points
+Does the school maintain an appropriate balance between assets and liabilities over time? Available
+Meets Standard:
+• Debt to Asset Ratio is less than 95 percent 20
+Approaches Standard:
+• Debt to Asset Ratio is between 95 and 100 percent 10
+Does Not Meet Standard:
+• Debt to Asset Ratio is greater than 100 percent 0
+Total Points Available—Indicator 1: 100 points
+
+--- Page 10 ---
+SECTION II, INDICATOR 2: FISCAL MANAGEMENT & OVERSIGHT
+Measure 2a, Adherence to GAAP Standards
+Points
+Is the school following Generally Accepted Accounting Principles (GAAP)? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of the charter
+contract relating to financial management and oversight expectations as evidenced by an
+annual independent audit that includes:
+o An unqualified audit opinion;
+o An audit devoid of significant findings and conditions, material weaknesses, or
+20
+significant internal control weaknesses;
+o An audit that does not include a going concern disclosure in the notes or an
+explanatory paragraph; and
+o No other adverse statement indicating noncompliance with applicable laws, rules,
+regulations, and provisions of the charter contract relating to financial management
+and oversight.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+0
+its charter contract relating to financial management and oversight expectations as
+evidenced by an annual independent audit.
+Measure 2b, Adherence to Federal Financial Requirements Points
+Is the school following all applicable financial requirements when expending federal funds? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of the charter
+contract relating to proper internal controls, expenditures, inventory, drawdowns, and cost
+principles when expending federal funds, including but not limited to:
+o Proper segregation of duties;
+15
+o Source documentation for expenditures paid with federal funds;
+o Complete and on-time submission of program budgets (Title I, IDEA, and grant
+budgets); and
+o Maintaining inventory controls and documentation in accordance with federal
+regulations for items purchased with federal funds.
+Approaches Standard:
+• The school failed to comply with all applicable laws, rules, regulations, and provisions of the
+charter contract relating to proper internal controls, expenditures, inventory, drawdowns, 10
+and cost principles when expending federal funds during its SCSC onsite or desk monitoring
+visit, but the school adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with all applicable laws, rules, regulations, and provisions of the
+0
+charter contract relating to proper internal controls, expenditures, inventory, drawdowns,
+and cost principles when expending federal funds.
+Measure 2c, Adherence to the Local Units of Administration Manual Points
+Is the school following the Local Units of Administration (LUA) Manual? Available
+Meets Standard:
+• The school complied with all material provisions of the LUA manual. 15
+
+--- Page 11 ---
+Approaches Standard:
+• The school failed to comply with at least one material provision of the LUA manual during its
+10
+SCSC onsite or desk monitoring visit, but the school adequately remedied its finding(s) and
+regained compliance.
+Does Not Meet Standard:
+0
+• The school failed to comply with one or more material provisions of the LUA manual.
+Measure 2d, Adherence to the School’s Own Financial Policies and Procedures Points
+Is the school adhering to its own financial policies and procedures? Available
+Meets Standard:
+• The school adhered to its own financial policies and procedures approved by the school’s 20
+governing board and/or developed by school staff.
+Approaches Standard:
+• The school failed to comply with at least one of its own financial policies and/or procedures
+10
+approved by the school’s governing board and/or developed by school staff, but the school
+adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one of its own financial policies and/or procedures 0
+approved by the school’s governing board and/or developed by school staff.
+Measure 2e, Enrollment Variance: [Actual Enrollment during the October FTE Count (fiscal year x) –
+Points
+school enrollment projection (fiscal year X)] / school enrollment projection (fiscal year X)
+Available
+Is the school able to project enrollment in a way that enables adequate budgeting?
+Meets Standard:
+10
+• Enrollment Variance equals less than 3 percent
+Approaches Standard:
+5
+• Enrollment Variance is between 3 and 8 percent
+Does Not Meet Standard:
+0
+• Enrollment Variance is greater than 8 percent
+Measure 2f, Timely Audit Submission
+Points
+Does the school have the proper financial documentation to allow for a timely audit review and
+Available
+submission?
+Meets Standard:
+20
+• The school submitted its financial audit on time, on or before November 1st.
+Approaches Standard:
+10
+• The school submitted its financial audit late, on or before December 1st.
+Does Not Meet Standard:
+0
+• The school submitted its financial audit late, after December 1st.
+Total Points Available—Indicator 2: 100 points
+
+--- Page 12 ---
+SECTION III: OPERATIONAL PERFORMANCE
+FUNDAMENTAL QUESTION
+Is the organization effective, compliant, and well-run?
+INDICATORS
+To answer the question above, the SCSC uses data from agency monitoring and other sources, as noted
+in the appendix of this document, to determine compliance with the indicators listed below.
+• Educational Program Compliance
+• Governance, Ethics, and Transparency
+• Obligations to Students
+• Employer Obligations
+• School Environment
+• Additional and Continuing Obligations
+MEETING GOALS
+In any year of the charter term, a state charter school will be deemed operationally compliant if it adheres
+to the requirements of its charter contract, all applicable rules and laws as measured by the indicators
+listed above, thus earning a score of at least 80 in the Operations section of the CPF.
+SECTION III: DETERMINATION OF COMPLIANCE
+As measured by the indicators and measures set forth in this section, is the school meeting operational
+performance standards?
+SCORING CATEGORIES:
+Meets Standards 80-100 points
+Approaches Standards 70-79 points
+Does Not Meet Standards 0-69 points
+
+--- Page 13 ---
+INDICATOR PERFORMANCE
+SECTION III, INDICATOR 1: EDUCATIONAL PROGRAM COMPLIANCE
+A charter school's overall purpose is to provide its students with a quality and innovative educational
+program. Schools must adhere to the educational program identified in its charter contract that was
+awarded on the basis of the program outlined in its petition.
+Measure 1a, Essential or Innovative Features and Mission-Specific Goals
+Is the school implementing all essential or innovative features of its program as defined in its current Points
+charter contract, and is the school's curricular and educational program aligned with its stated Available
+mission as evidenced through the attainment of mission-specific goals?
+Meets Standard:
+• The school has fully implemented all essential or innovative features of its education and
+4
+operational program as defined in the charter contract in all material respects, and the
+school has met all mission-specific goals included in its charter contract (if applicable)
+Approaches Standard:
+• The school has at least fully implemented one essential or innovative features of its
+education and operational program as defined in the charter contract in all material respects 2
+or the school has met at least one mission-specific goal included in its charter contract (if
+applicable).
+Does Not Meet Standard:
+• The school failed to fully implement any essential or innovative features of its education and
+0
+operational program as defined in the charter contract in all material respects, and the
+school failed to meet any mission-specific goals included in its charter contract (if applicable).
+Measure 1b, State Education Requirements Points
+Is the school complying with applicable state education requirements? Available
+Meets Standard:
+• The school complied with all applicable state laws, rules, regulations, provisions of its charter
+contract, and the school’s own policies and procedures relating to state education
+requirements, including but not limited to:
+4
+o Provided all state mandated programs;
+o Adhered to graduation requirements;
+o Implemented state-adopted content standards; and
+o Administered state assessments in the manner required by law and rule.
+Approaches Standard:
+• The school failed to comply with at least one applicable state law, rule, regulation, provision
+of the charter contract, or the school’s own policies and procedures relating to state 2
+education requirements during its SCSC onsite or desk monitoring visit, but the school
+adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable state law, rule, regulation, provision
+0
+of the charter contract, or the school’s own policies and procedures relating to state
+education requirements.
+Measure 1c, Federal Education Requirements Points
+Is the school complying with applicable federal education requirements? Available
+Meets Standard: 4
+
+--- Page 14 ---
+• The school complied with all applicable federal laws, rules, regulations, and the school’s own
+policies and procedures relating to federal education requirements, including but not limited
+to:
+o Federal assessment security and reporting of accountability requirements; and
+o Charter School Program grant, Title I, IV, and V requirements.
+o McKinney-Vento Homeless Assistance Act, Charter School Program grant, Title I, IV,
+and V requirements.
+Approaches Standard:
+• The school failed to comply with at least one applicable federal law, rule, regulation,
+2
+provision of the charter contract, or the school’s own policies and procedures relating to
+federal education requirements.
+Does Not Meet Standard:
+• The school failed to comply with two or more applicable federal laws, rules, regulations,
+0
+provisions of the charter contract, or the school’s own policies and procedures relating to
+federal education requirements.
+Measure 1d, Data Reporting Points
+Is the school complying with all data and financial reporting requirements? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of its charter
+contract relating to relevant reporting requirements, including timelines and deadlines, to
+the SCSC, GaDOE, and/or federal authorities, including but not limited to:
+o QBE/FTE Data Reporting;
+o Personnel Reporting;
+o Student Record Reporting;
+o CCRPI Data Reporting;
+o Consolidated LEA Implementation Plan (CLIP) for federal programs; 5
+o Special Education Data Reporting;
+o Required Data Surveys;
+o Complete and on-time submission of financial reports, such as its annual budgets,
+revised budgets, and/or DE 046, in the manner prescribed by GaDOE or the SCSC;
+o Timely periodic financial reports as required by the SCSC, GaDOE, or other state
+agencies;
+On-time submission and completion of its annual independent audit by the deadline established by
+the SCSC.
+Approaches Standard:
+• The school failed to comply with one applicable law, rule, regulation, or provision of its
+3
+charter contract relating to relevant reporting requirements, including timelines and
+deadlines, to the SCSC, GaDOE, and/or federal authorities.
+Does Not Meet Standard:
+• The school failed to comply with two or more laws, rules, regulations, or provisions of its
+0
+charter contract relating to relevant reporting requirements, including timelines and
+deadlines, to the SCSC, GaDOE, and/or federal authorities.
+Total Points Available—Section III, Indicator 1: 17 points
+
+--- Page 15 ---
+SECTION III, INDICATOR 2: GOVERNANCE, ETHICS, AND TRANSPARENCY
+A charter school's governing board must provide adequate oversight of school management and
+operations to ensure that the school is fulfilling its duties to students, employees, parents, and the general
+public.
+Measure 2a, General Governance Points
+Is the governing board complying with all applicable general governance requirements? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provisions of its charter
+contract, and its policies relating to governance by its board, including but not limited to:
+o Board policies;
+o Board bylaws; 4
+o Code of ethics;
+o Conflicts of interest;
+o Board composition and/or membership laws and rules; and
+o Restrictions on compensation.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of
+the charter contract, or its policies relating to governance by its governing board during its 2
+SCSC onsite or desk monitoring visit, but the school adequately remedied its finding(s) and
+regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of 0
+the charter contract, or its policies relating to governance by its board.
+Measure 2b, Open Governance Points
+Is the governing board complying with all applicable open governance requirements? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provision of its charter
+4
+contract, and its policies relating to the Georgia Open Meetings Act and Open Records Act
+requirements.
+Approaches Standard:
+• The school failed to comply with all applicable laws, rules, regulations, provision of its
+charter contract, or its policies relating to the Georgia Open Meetings Act and Open Records 2
+Act requirements during its SCSC onsite or desk monitoring visit, but the school adequately
+remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with all applicable laws, rules, regulations, provision of its
+0
+charter contract, or its policies relating to the Georgia Open Meetings Act and Open Records
+Act requirements.
+Measure 2c, Governance Training Points
+Is the governing board complying with all applicable governance training requirements? Available
+Meets Standard:
+• The school took action to ensure that all governing board members comply with all
+applicable laws, rules, regulations, provision of its charter contract, and its policies relating
+4
+to the participation of its governing board in required trainings, including, but not limited to,
+annual attendance by the entire governing board at SCSC provided or approved training
+pursuant to O.C.G.A. § 20-2-2084(f).
+
+--- Page 16 ---
+Does Not Meet Standard:
+• The school failed to take action to ensure that all governing board members comply with all
+applicable laws, rules, regulations, provision of its charter contract, and its policies relating
+0
+to the participation of its governing board in required trainings, including, but not limited to,
+annual attendance by the entire governing board at SCSC provided or approved training
+pursuant to O.C.G.A. § 20-2-2084(f).
+Measure 2d, Transparent Governance and Communication with Stakeholders Points
+Is the governing board operating transparently and effectively communicating with stakeholders? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provisions of its charter
+contract, or its policies relating to operating transparently and effectively communicating
+with stakeholders, including but not limited to:
+o Following provisions in SCSC rule 691-2-.03 regarding providing the public easy
+4
+access to informational items on the school’s website;
+o Communicating school leadership and other major school changes in a timely and
+transparent matter; and
+o Appropriately and promptly responding to stakeholder complaints, questions, and
+concerns.
+Approaches Standard:
+• The school failed to comply with all applicable laws, rules, regulations, provisions of its
+charter contract, or its policies relating to operating transparently and effectively 2
+communicating with stakeholders during its SCSC onsite or desk monitoring visit, but the
+school adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with all applicable laws, rules, regulations, provisions of its
+0
+charter contract, or its policies relating to operating transparently and effectively
+communicating with stakeholders.
+Measure 2e, Budget Approved in Accordance with State Law Did the school approve its budget in
+Points
+accordance with state law?
+Available
+Meets Standard:
+• The school’s budget was approved in accordance with state law, including but not limited to
+preforming the following items from O.C.G.A. § 20‐2‐167.1 related to the school’s budget
+approval:
+o Conducting two public meetings to provide an opportunity for public input on the 4
+proposed budget;
+o Advertising the two public meetings in the school’s legal organ; and
+o Making a summary of the proposed annual operating budget a publicly available
+area of the school’s website.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable state law requirement regarding the 0
+passage of the school’s annual budget.
+Total Points Available—Section III, Indicator 2: 20 points
+
+--- Page 17 ---
+SECTION III, INDICATOR 3: OBLIGATIONS TO STUDENTS
+Families entrust schools with the education and welfare of their children, and the school must afford those
+children the appropriate rights and care.
+Measure 3a, Rights of All Students Points
+Is the school protecting the rights of all students? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provisions of its charter
+contract, and its policies relating to the rights of students, including but not limited to:
+o Policies and practices related to admissions, lottery, waiting lists, fair and open
+recruitment, and enrollment (including rights to enroll or maintain enrollment);
+o The collection and protection of student information (that could be used in
+6
+discriminatory ways or otherwise contrary to law);
+o Due process protections, privacy, civil rights, and student liberties requirements,
+including First Amendment protections and the Establishment Clause restrictions
+prohibiting public schools from engaging in religious instruction; and
+o Conduct of discipline (discipline hearings and suspension and expulsion policies and
+practices).
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its
+3
+charter contract, or its policies relating to the rights of students during its SCSC onsite or desk
+monitoring visit, but the school adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its 0
+charter contract, or its policies relating to the rights of students.
+Measure 3b, Rights of Students with Disabilities Points
+Is the school protecting the rights of students with disabilities? Available
+Meets Standard:
+• Consistent with the school’s status and responsibilities as a Local Education Agency (LEA), the
+school complied with all applicable laws, rules, regulations, and provisions of the charter
+contract (including the Individuals with Disabilities Education Act, Section 504 of the
+Rehabilitation Act of 1973, and the Americans with Disabilities Act) relating to the treatment
+of students with identified disabilities and those suspected of having a disability, including
+but not limited to:
+o Identification and referral of students who may have a disability;
+6
+o Operational compliance regarding the academic program, assessments, and all
+other aspects of the school's program and responsibilities;
+o Discipline, including due process protections, manifestation determinations, and
+behavioral intervention plans;
+o Appropriately implementing student Individualized Education Programs and Section
+504 plans;
+o Ensuring appropriate access to the school's facilities and programs to students and
+parents.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+its charter contract relating to the treatment of students with identified disabilities and those 3
+suspected of having a disability during its SCSC onsite or desk monitoring visit but the school
+adequately remedied its finding(s) and regained compliance.
+
+--- Page 18 ---
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+0
+its charter contract relating to the treatment of students with identified disabilities and those
+suspected of having a disability.
+Measure 3c, Rights of Students who are English Learners (ELs) Points
+Is the school protecting the rights of English Learners (ELs)? Available
+Meets Standard:
+• The school complied with all applicable provisions of Title III of the Every Student Succeeds
+Act (ESSA) and all applicable state and federal laws, rules, regulations, and provisions of its
+charter contract relating to EL requirements, including but not limited to:
+o Required policies related to the service of EL students; 6
+o Proper steps for identification of students in need of EL services;
+o Appropriate and equitable delivery of services to identified students;
+o Appropriate accommodations on assessments;
+o Exiting of students from EL services; and
+o Ongoing monitoring of exited students.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+3
+its charter contract relating to EL requirements during its SCSC onsite or desk monitoring
+visit, but the school adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of 0
+its charter contract relating to EL requirements.
+Total Points Available—Section III, Indicator 3: 18 points
+
+--- Page 19 ---
+SECTION III, INDICATOR 4: EMPLOYER OBLIGATIONS
+The school must respect its employees and ensure that they are duly qualified to further the education
+and welfare of students.
+Measure 4a, Employee Qualifications, Evaluations, and Criminal Records Checks
+Points
+Is the school meeting teacher and other employee qualification and criminal background check
+Available
+requirements?
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of its charter
+contract relating to employee qualifications, employee evaluations, and criminal background
+checks, including but not limited to:
+o Title II, Part A requirements; 5
+o Implementation of the Teacher and Leader Keys Effectiveness Systems (TKES and
+LKES);
+o Ensuring staff have a proper background check or clearance certificate issued by the
+Georgia Professional Standards Commission.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+its charter contract relating to employee qualifications, employee evaluations, and criminal 2
+background checks requirements during its SCSC onsite or desk monitoring visit, but the
+school adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+0
+its charter contract relating to employee qualifications, employee evaluations, and criminal
+background checks requirements.
+Measure 4b, Employee Rights Points
+Is the school respecting employee rights? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provisions of its charter
+contract, and its governing policies relating to employment, including, but not limited to,
+5
+professional qualifications, nepotism and conflict of interest policies, the Fair Labor
+Standards Act, the Family Medical Leave Act, the Americans with Disabilities Act, and
+employment contracts.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its
+charter contract, or its governing policies relating to employment, including, but not limited
+to, professional qualifications, nepotism and conflict of interest policies, the Fair Labor 2
+Standards Act, the Family Medical Leave Act, the Americans with Disabilities Act, and
+employment contracts.during its SCSC onsite or desk monitoring, but the school adequately
+remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its
+charter contract, or its governing policies relating to employment, including, but not limited
+0
+to, professional qualifications, nepotism and conflict of interest policies, the Fair Labor
+Standards Act, the Family Medical Leave Act, the Americans with Disabilities Act, and
+employment contracts.
+Measure 4c, Employee Civil Rights Points
+Does the school adhere to applicable requirements to ensure the protection of employee civil rights? Available
+
+--- Page 20 ---
+Meets Standard:
+• The school complied with applicable notice, grievance procedure, and substantive
+5
+requirements of federal and state laws, rules, or regulations prohibiting employment
+discrimination.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, or regulation prohibiting
+2
+employment discrimination, but the school adequately remedied its findings (s) and regained
+compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, or regulation prohibiting 0
+employment discrimination.
+Total Points Available—Section III, Indicator 4: 15 points
+
+--- Page 21 ---
+SECTION III, INDICATOR 5: SCHOOL ENVIRONMENT
+A safe and healthy school environment is critical to creating a conducive learning environment and
+protecting the well-being of students and employees.
+Measure 5a, Facility Points
+Is the school complying with facilities requirements? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of its charter
+contract relating to the school's facilities including but not limited to:
+o Fire inspections and related records;
+o Viable certificate of occupancy;
+6
+o Documentation of requisite insurance coverage;
+o Approval from GaDOE regarding initial site selection and facility requirements; and
+o Subsequent reports and approvals related to facility agreements, changes,
+maintenance, modifications, and expansion, as required by law, SCSC and GaDOE
+rules, regulations, and policies.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+its charter contract relating to facility safety and the protection of student and employee 3
+health during its SCSC facility visit or policy, procedure, and practice review, but the school
+adequately remedied its finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of 0
+its charter contract relating to the school's facilities.
+Measure 5b, Health and Safety
+Points
+Is the school complying with health and safety requirements?
+Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, and provisions of its charter
+contract relating to safety and the protection of student and employee health, including, but
+not limited to:
+o School Health Nurse Program;
+o Conducting child abuse and neglect training;
+6
+o Annual health assessments of students;
+o Diabetes Medical Management Plans;
+o Access to auto-injectable epinephrine and automated external defibrillators as
+appropriate;
+o Scoliosis screening; and
+o A physically safe and secure environment.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of
+its charter contract relating to safety and the protection of student and employee health 3
+during its SCSC onsite or desk monitoring visit, but the school adequately remedied its
+finding(s) and regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, or provision of 0
+its charter contract relating to safety and the protection of student and employee health.
+
+--- Page 22 ---
+Measure 5c, Information, Data, and Communication
+Is the school maintaining student and employee information and data securely and communicating Points
+with stakeholders appropriately? Available
+Meets Standard:
+• The school complied with all applicable laws, rules, regulations, provisions of its charter
+contract, governing board policies, and SCSC directives relating to providing required federal
+notices and the handling of information and stakeholder communication, including but not
+limited to:
+6
+o Giving appropriate notices and maintaining the security of providing access to
+student records under the Family Educational Rights and Privacy Act and other
+applicable authorities;
+o Transferring of student records; and
+o Confidentiality of personnel records not subject to open records requirements.
+Approaches Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its
+charter contract, governing board policy, or SCSC directive relating to providing required
+3
+federal notices and the handling of information and stakeholder communication during its
+SCSC onsite or desk monitoring visit, but the school adequately remedied its finding(s) and
+regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one applicable law, rule, regulation, provision of its
+0
+charter contract, governing board policy, or SCSC directive relating to providing required
+federal notices and the handling of information and stakeholder communication.
+Total Points Available—Section III, Indicator 5: 18 points
+
+--- Page 23 ---
+SECTION III, INDICATOR 6: ADDITIONAL AND CONTINUING OBLIGATIONS
+A charter school must faithfully fulfill all its obligations and quickly remedy any instance of noncompliance.
+Measure 6a, Additional Obligations Points
+Is the school complying with all other obligations? Available
+Meets Standard:
+• The school complied with all other legal, statutory, regulatory, or contractual
+requirements, including those contained in its charter contract, that are not otherwise
+explicitly addressed in these Operational Performance Standards, including but not limited
+to requirements from the following sources:
+o Revisions to state charter law;
+o Consent decrees;
+o Provisions of the National School Lunch Program, School Breakfast Program,
+6
+and/or After-School Snack Program, including nutritional and reimbursement
+requirements thereof, if food service is provided;
+o School bus specifications, bus driver training and licensing requirements, and
+transportation survey deadlines, if transportation is provided;
+o Intervention requirements by the authorizer; and
+o Requirements by other entities to which the charter school is accountable (e.g.,
+Georgia Department of Education, Professional Standards Commission,
+Department of Labor, etc.)
+Approaches Standard:
+• The school failed to comply with at least one other legal, statutory, regulatory, or
+contractual requirement, including those contained in its charter contract that is not
+3
+otherwise explicitly addressed in these Operational Performance Standards during its SCSC
+onsite or desk monitoring visit, but the school adequately remedied its finding(s) and
+regained compliance.
+Does Not Meet Standard:
+• The school failed to comply with at least one other legal, statutory, regulatory, or
+0
+contractual requirement, including those contained in its charter contract that is not
+otherwise explicitly addressed in these Operational Performance Standards.
+Measure 6b, Continuing Obligations Points
+Is the school remedying noncompliance after proper notification? Available
+Meets Standard:
+• The school fulfilled the terms of a corrective action plan required because of the school’s
+6
+probationary status, and the SCSC determined that the conditions which precipitated the
+probation no longer exist and that no new conditions necessitate probationary status.
+Does Not Meet Standard:
+• Failure to adhere to probation requirements, including but not limited to failure to
+implement a corrective action plan; failure to implement a required corrective action plan 0
+timely; failure to produce interim reports in the form and at the time required by the SCSC,
+or failure to remediate conditions that precipitated the probationary status.
+Total Points Available—Section III, Indicator 6: 12 points
+
+--- Page 24 ---
+DATA SOURCES COMPILED
+Academic Performance:
+Indicators Data Source
+GaDOE: CCRPI Scoring by Component data file, CCRPI Calculation Guides, Student
+Grade Band Scores Record data file
+SCSC: Value- Added Impact report, Student Record data file
+GaDOE: CCRPI Scoring by Component data file, CCRPI Calculation Guides, Student
+Schoolwide Scores Record data file
+SCSC: Value- Added Impact report, Student Record data file
+Financial Performance:
+Indicators Measures Data Source
+School Audit Report: Governmental Funds-Balance Sheet
+School Audit Report: Statement of Revenues, Expenditures,
+Near-Term Measures
+and Changes in Fund Balance
+Fiscal Viability School Audit Report: Notes
+School Audit Report: Statement of Activities/Change in Net
+Sustainability Measures Position and Audit Notes
+School Audit Report: Statement of Net Position
+SCSC Annual Enrollment Projection Form
+GADOE: Data Collections, Student Enrollment by Grade Level
+GaDOE: Charter School Annual Report, SEA Program
+Management and
+Fiscal Management Monitoring, Financial Reports
+Oversight
+SCSC: Monitoring Activities, Complaint Investigations
+Other: Reports of Noncompliance from a State or Federal
+Agency, Independent Audit Report
+Operational Performance:
+Indicators Data Source
+GaDOE: Charter School Annual Report, Cross-Functional Monitoring
+Reports, On-time Data Collection & Submission Reports
+Educational Program
+SCSC: Monitoring Activities, Complaint Investigations, On-time Data
+Compliance
+Collection & Submission Reports
+Other: Reports of Noncompliance from a State or Federal Agency
+Governance, Ethics and SCSC: Monitoring Activities, Complaint Investigations, Governance
+Transparency Training Attendance Verification Reports
+GaDOE: Special Education Compliance Reports
+Obligations to Students SCSC: Monitoring Activities, Complaint Investigations
+Other: Reports of Noncompliance from a State or Federal Agency
+SCSC: Monitoring Activities, Complaint Investigations
+Employer Obligations
+Other: Reports of Noncompliance from a State or Federal Agency
+SCSC: Monitoring Activities, Complaint Investigations
+School Environment
+Other: Reports of Noncompliance from a State or Federal Agency
+GaDOE: Nutrition Program Monitoring Reports, Data Conference
+Additional and Continuing
+Attendance Verification Reports
+Obligations
+SCSC: Monitoring Activities, Complaint Investigations
+
+--- Page 25 ---
+Other: Reports of Noncompliance from a State or Federal Agency
+

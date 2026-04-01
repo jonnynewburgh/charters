@@ -1,0 +1,49 @@
+school_name,authorizer,year_opened,grade_span_raw,grade_span,curriculum_type,location_type,has_cmo,cmo_name,is_conversion,charter_end
+Centennial Academy,APS,2014,K-8,ESMS,general,urban,0,,1,2029
+George Walton Comprehensive High School,Cobb,1998,9-12,MSHS,general,suburban,0,,1,2028
+Atlanta Classical Academy,APS,2014,K-12,K12,classical,urban,0,,0,2029
+Atlanta Neighborhood Charter School (ES),APS,2001,K-5,ES,general,urban,0,,0,2026
+Atlanta Neighborhood Charter School (MS),APS,2005,6-8,MSHS,general,urban,0,,0,2026
+Charles R. Drew Charter School (ES),APS,2000,K-5,ES,general,urban,1,Purpose Built Schools,0,2027
+Charles R. Drew Charter School (JA/SA),APS,2012,8-12,MSHS,general,urban,1,Purpose Built Schools,0,2027
+KIPP Atlanta Collegiate,APS,2011,9-12,MSHS,general,urban,1,KIPP,0,2029
+KIPP Soul Academy,APS,2021,5-8,MSHS,general,urban,1,KIPP,0,2029
+KIPP Soul Primary,APS,2019,K-4,ES,general,urban,1,KIPP,0,2029
+KIPP STRIVE Academy,APS,2009,5-8,MSHS,general,urban,1,KIPP,0,2029
+KIPP Strive Primary,APS,2014,K-3,ES,general,urban,1,KIPP,0,2029
+KIPP Vision,APS,2010,5-8,MSHS,general,urban,1,KIPP,0,2029
+KIPP Vision - Primary,APS,2014,K-4,ES,general,urban,1,KIPP,0,2029
+KIPP WAYS,APS,2003,5-8,MSHS,general,urban,1,KIPP,0,2029
+KIPP WAYS - Primary,APS,2014,K-3,ES,general,urban,1,KIPP,0,2029
+The Kindezi School,APS,2010,K-8,ESMS,general,urban,1,Kindezi,0,2025
+The Kindezi School Old 4th Ward,APS,2016,K-8,ESMS,general,urban,1,Kindezi,0,2025
+Wesley International Academy,APS,2007,K-8,ESMS,language,urban,0,,0,2028
+Westside Atlanta Charter School,APS,2013,K-5,ES,general,urban,0,,0,2028
+Berrien Academy Performance Learning Center,Berrien,2004,9-12,MSHS,career,rural,0,,0,2025
+Coastal Empire Montessori School,Chatham,2008,K-5,ES,montessori,urban,0,,0,2027
+Oglethorpe Charter School,Chatham,1999,6-8,MSHS,general,urban,0,,0,2025
+Savannah Classical Academy,Chatham,2013,K-8,ESMS,classical,urban,0,,0,2026
+Savannah Classical Academy High School,Chatham,2013,9-10,MSHS,classical,urban,0,,0,2026
+Susie King Taylor Community School,Chatham,2017,K-8,ESMS,general,urban,0,,0,2026
+Tybee Island Maritime Academy,Chatham,2013,K-5,ES,project_based,suburban,0,,0,2025
+Utopian Academy for the Arts Elementary School,Clayton,2020,K-5,ES,arts,suburban,1,Utopian Academy,0,2025
+Utopian Academy for the Arts High School,Clayton,2022,9-12,MSHS,arts,suburban,1,Utopian Academy,0,2027
+Utopian Academy for the Arts,Clayton,2014,6-8,MSHS,arts,suburban,1,Utopian Academy,0,2029
+DeKalb Agriculture Technology Environment,DeKalb,2005,K-8,ESMS,STEM,suburban,0,,0,2026
+DeKalb PATH Academy,DeKalb,2002,5-8,MSHS,general,suburban,0,,0,2025
+DeKalb Preparatory Academy,DeKalb,2012,K-8,ESMS,general,suburban,0,,0,2029
+International Community School,DeKalb,2002,K-5,ES,language,suburban,0,,0,2029
+Leadership Preparatory Academy,DeKalb,2010,K-8,ESMS,general,suburban,0,,0,2028
+Tapestry Public Charter School,DeKalb,2014,6-12,MSHS,general,suburban,0,,0,2027
+The GLOBE Academy,DeKalb,2013,K-8,ESMS,language,suburban,0,,0,2028
+The Museum School of Avondale Estates,DeKalb,2010,K-8,ESMS,project_based,suburban,0,,0,2027
+Brighten Academy,Douglas,2006,K-8,ESMS,general,suburban,0,,0,2027
+Amana Academy,Fulton,2005,K-8,ESMS,language,suburban,0,,0,2024
+Chattahoochee Hills Charter School,Fulton,2013,K-8,ESMS,general,rural,0,,0,2026
+Fulton Academy of Science and Technology (FAST),Fulton,2016,K-8,ESMS,STEM,suburban,0,,0,2026
+Hapeville Charter Career Academy,Fulton,2004,9-12,MSHS,career,urban,0,,0,2025
+KIPP South Fulton Academy,Fulton,2003,5-8,MSHS,general,suburban,1,KIPP,0,2028
+Skyview Charter School,Fulton,2016,9-12,MSHS,general,suburban,0,,0,2024
+The Main Street Academy,Fulton,2010,K-8,ESMS,general,suburban,0,,0,2028
+Lake Oconee Academy,Greene,2007,K-12,K12,general,rural,0,,0,2029
+New Life Academy of Excellence,Gwinnett,2011,K-8,ESMS,general,suburban,0,,0,2029

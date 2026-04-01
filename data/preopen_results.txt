@@ -1,0 +1,165 @@
+========================================================================
+SCSC PRE-OPENING MODEL — Descriptive Results
+Dataset: 49 schools  |  CPF modern era 2020-21 to 2023-24
+========================================================================
+
+MEAN FINANCIAL SCORE BY CURRICULUM TYPE
+--------------------------------------------------
+  career                n= 1  mean= 95.0  range=[95-95]
+  STEM                  n=11  mean= 89.1  range=[82-97]
+  virtual               n= 3  mean= 88.3  range=[75-100]
+  classical             n= 4  mean= 88.0  range=[77-94]
+  language              n= 4  mean= 84.8  range=[65-95]
+  arts                  n= 5  mean= 83.9  range=[76-93]
+  general               n=12  mean= 83.1  range=[62-100]
+  montessori            n= 1  mean= 80.0  range=[80-80]
+  project_based         n= 6  mean= 79.5  range=[60-92]
+
+MEAN FINANCIAL SCORE BY LOCATION
+--------------------------------------------------
+  rural                 n= 7  mean= 93.7  range=[85-100]
+  statewide             n= 4  mean= 90.0  range=[75-100]
+  suburban              n=15  mean= 85.5  range=[65-96]
+  urban                 n=21  mean= 81.2  range=[60-97]
+
+MEAN FINANCIAL SCORE BY GRADE SPAN
+--------------------------------------------------
+  K12                   n= 7  mean= 92.5  range=[69-100]
+  ESMS                  n=30  mean= 84.3  range=[60-95]
+  MSHS                  n= 9  mean= 83.1  range=[72-96]
+  ES                    n= 1  mean= 80.0  range=[80-80]
+
+MEAN FINANCIAL SCORE: replication vs. independent
+--------------------------------------------------
+  Replication       n= 4  mean= 79.0  range=[62-91]
+  Independent       n=43  mean= 85.8  range=[60-100]
+
+MEAN FINANCIAL SCORE: CMO-managed vs. independent
+--------------------------------------------------
+  CMO-managed       n= 3  mean= 95.0  range=[90-100]
+  Independent       n=44  mean= 84.5  range=[60-100]
+
+========================================================================
+ENROLLMENT ANALYSIS  (schools with Year 1 and Year 3 data, n=31)
+========================================================================
+  Median Year 1 enrollment:  417
+  Median Year 3 enrollment:  430
+  Median growth Yr1->Yr3:    1.33x
+
+  School                                           Yr1   Yr3      x
+  --------------------------------------------------------------
+  Cirrus Academy Charter School                    467   430   0.92x
+  Odyssey Charter School                           358   348   0.97x
+  Georgia Cyber Academy                          13659 14319   1.05x
+  BIA Charter School                               480   509   1.06x
+  Scintilla Charter Academy                        462   513   1.11x
+  Georgia School for Innovation and the Classics   635   718   1.13x
+  DuBois Integrity Academy                         669   771   1.15x
+  International Academy of Smyrna                  842   993   1.18x
+  Statesboro STEAM Academy                         148   175   1.18x
+  Atlanta Heights Charter School                   589   707   1.20x
+  Ivy Prep Academy at Kirkwood                     417   509   1.22x
+  Furlow Charter School                            450   560   1.24x
+  SLAM Academy of Atlanta                           72    92   1.28x
+  Coweta Charter Academy                           184   239   1.30x
+  SAIL School for Arts-Infused Learning            430   568   1.32x
+  International Charter School of Atlanta          552   733   1.33x
+  International Charter Academy of Georgia         140   186   1.33x
+  Spring Creek Charter Academy                     280   376   1.34x
+  Cherokee Charter Academy                         813  1099   1.35x
+  Genesis Innovation Academy for Boys              228   316   1.39x
+  Fulton Leadership Academy                        106   149   1.41x
+  Northwest Classical Academy                      505   728   1.44x
+  Pataula Charter Academy                          240   357   1.49x
+  Liberty Tech Charter School                      278   416   1.50x
+  Utopian Academy for the Arts Charter School      179   269   1.50x
+  Academy for Classical Education                  759  1394   1.84x
+  Genesis Innovation Academy for Girls             172   332   1.93x
+  Resurgence Hall Charter School                   115   276   2.40x
+  Ethos Classical Charter School                   123   338   2.75x
+  Southwest Georgia STEM                            87   353   4.06x
+  Georgia Connections Academy                      598  2994   5.01x
+
+========================================================================
+OLS REGRESSION — Outcome: Mean CPF Financial Score (0-100)
+Sample: 47 schools with financial score data
+========================================================================
+R² = 0.401  |  Adj R² = 0.139  |  F(14,32)=1.53  p=0.156
+
+  Variable                         Coef       SE       t       p
+  ------------------------------------------------------------
+  const                           76.75     7.97    9.63   0.000 ***
+  is_replication                  -2.03     5.52   -0.37   0.716 
+  has_cmo                         18.27    13.11    1.39   0.173 
+  is_virtual                      11.24    10.19    1.10   0.278 
+  log_years_open                   0.71     2.55    0.28   0.783 
+  curr_STEM                       10.36     4.27    2.43   0.021 **
+  curr_classical                   9.86     7.02    1.40   0.170 
+  curr_arts                        6.85     6.32    1.09   0.286 
+  curr_project_based               4.35     5.98    0.73   0.472 
+  curr_language                    7.23     6.45    1.12   0.271 
+  curr_montessori                  5.49    11.39    0.48   0.633 
+  curr_virtual                    -4.91     6.07   -0.81   0.425 
+  curr_career                     -3.18    10.73   -0.30   0.769 
+  loc_urban                       -2.23     4.44   -0.50   0.619 
+  loc_rural                       12.44     5.74    2.17   0.038 **
+  loc_statewide                   -8.08    11.49   -0.70   0.487 
+
+  Reference categories: curriculum=general, location=suburban
+  * p<0.10  ** p<0.05  *** p<0.01
+  Note: small sample (n=47) — treat coefficients as directional
+
+========================================================================
+PER-SCHOOL SUMMARY
+========================================================================
+  School                                         Open Repl CMO  Yr1 Enr Mean Fin Mean Acad
+  ------------------------------------------------------------------------------------
+  Furlow Charter School                          2016    0   0      450    100.0      75.0
+  Georgia Connections Academy                    2011    0   1      598    100.0      75.0
+  Baconton Community Charter School              2000    0   0        -     98.8      81.2
+  Georgia School for Innovation and the Classics 2016    0   0      635     96.9      81.2
+  Liberty Tech Charter School                    2016    0   0      278     96.0      85.0
+  Destinations Career Academy of Georgia         2023    0   1      605     95.0       0.0
+  International Charter School of Atlanta        2016    0   0      552     95.0      81.2
+  Academy for Classical Education                2014    0   0      759     94.4      81.2
+  Northwest Classical Academy                    2021    0   0      505     93.8      68.8
+  Odyssey Charter School                         2017    0   0      358     93.1      68.8
+  Pataula Charter Academy                        2010    0   0      240     93.1      75.0
+  Scintilla Charter Academy                      2016    0   0      462     93.1      75.0
+  Spring Creek Charter Academy                   2019    0   0      280     93.1      68.8
+  Southwest Georgia STEM                         2016    0   0       87     93.1      81.2
+  BIA Charter School                             2017    0   0      480     92.5      81.2
+  Resurgence Hall Middle Academy                 2022    1   0       77     91.2      87.5
+  International Charter Academy of Georgia       2018    0   0      140     90.6      81.2
+  DELTA STEAM Academy                            2019    0   0        -     90.0      75.0
+  Georgia Cyber Academy                          2014    0   1    13659     90.0      75.0
+  Resurgence Hall Charter School                 2017    0   0      115     89.4      81.2
+  DuBois Integrity Academy                       2016    0   0      669     88.8      68.8
+  DeKalb Brilliance Academy                      2022    0   0      171     88.8      75.0
+  Yi Hwang Academy of Language Excellence        2019    0   0        -     88.8      81.2
+  Utopian Academy for the Arts Charter School    2014    0   0      179     88.3      50.0
+  Ethos Classical Charter School                 2019    0   0      123     86.9      75.0
+  Atlanta Unbound Academy                        2019    0   0        -     86.9      75.0
+  Genesis Innovation Academy for Girls           2017    0   0      172     86.2      81.2
+  Genesis Innovation Academy for Boys            2017    0   0      228     85.6      81.2
+  Statesboro STEAM Academy                       2016    0   0      148     85.0      56.2
+  Atlanta SMART Academy                          2019    0   0        -     84.4      62.5
+  Utopian Academy for the Arts Trilith           2023    1   0       68     82.5     100.0
+  Cirrus Academy Charter School                  2016    0   0      467     81.9      83.3
+  Liberation Academy                             2023    0   0       76     80.0       0.0
+  Sankofa Montessori                             2023    0   0       88     80.0         -
+  Amana Academy West Atlanta                     2022    1   0      166     80.0      87.5
+  SAIL School for Arts-Infused Learning          2017    0   0      430     80.0      41.7
+  Cherokee Charter Academy                       2011    0   0      813     76.7      41.7
+  Georgia Fugees Academy                         2019    0   0        -     75.6      41.7
+  SLAM Academy of Atlanta                        2018    0   0       72     75.5      41.2
+  The Anchor School                              2023    0   0       86     75.0      50.0
+  Coweta Charter Academy                         2010    0   0      184     72.5      81.2
+  Fulton Leadership Academy                      2010    0   0      106     71.7      58.3
+  Atlanta Heights Charter School                 2012    0   0      589     68.8      75.0
+  Miles Ahead Charter School                     2023    0   0      194     67.5       0.0
+  International Academy of Smyrna                2011    0   0      842     65.0      56.2
+  Ivy Prep Academy at Kirkwood                   2016    1   0      417     62.5      75.0
+  PEACE Academy Charter                          2023    0   0      133     60.0       0.0
+  RISE Preparatory Charter School                2023    0   0      457        -         -
+  Zest Preparatory Academy Charter School        2023    0   0      159        -       0.0

@@ -1,0 +1,167 @@
+school_year,school_name,academic,fin_desig,fin_ind1,fin_ind2,ops_score,ops_desig
+2023-24,Academy for Classical Education,Exceeds,Meets,90,95,94,Meets
+2023-24,Amana Academy West Atlanta,Exceeds,Approaches,90,60,76,Approaches
+2023-24,Atlanta Heights Charter School,Meets,Approaches,80,70,77,Approaches
+2023-24,Atlanta SMART Academy,Meets,Approaches,80,60,73,Approaches
+2023-24,Atlanta Unbound Academy,Varied Standards,Approaches,75,60,69,DNM
+2023-24,Baconton Community Charter School,Exceeds,Meets,100,100,87,Meets
+2023-24,BIA Charter School,Exceeds,Meets,90,90,69,DNM
+2023-24,Cherokee Charter Academy,Varied Standards,DNM,,,,Meets
+2023-24,Cirrus Academy Charter School,Exceeds,Approaches,80,55,80,Meets
+2023-24,Coweta Charter Academy,Exceeds,DNM,60,60,94,Meets
+2023-24,DeKalb Brilliance Academy,Meets,Meets,100,85,90,Meets
+2023-24,DELTA STEAM Academy,Meets,Meets,100,80,73,Approaches
+2023-24,Destinations Career Academy of Georgia,Varied Standards,Meets,100,90,60,DNM
+2023-24,DuBois Integrity Academy,Approaches,Meets,90,90,89,Meets
+2023-24,Ethos Classical Charter School,Meets,Approaches,70,65,70,Approaches
+2023-24,Fulton Leadership Academy,Varied Standards,Approaches,,,,Meets
+2023-24,Furlow Charter School,Meets,Meets,100,100,90,Meets
+2023-24,Genesis Innovation Academy for Boys,Exceeds,Approaches,100,75,84,Meets
+2023-24,Genesis Innovation Academy for Girls,Exceeds,Meets,100,80,84,Meets
+2023-24,Georgia Connections Academy,Meets,Meets,100,100,87,Meets
+2023-24,Georgia Cyber Academy,Varied Standards,Approaches,100,60,82,Meets
+2023-24,Georgia Fugees Academy,Varied Standards,Approaches,90,65,63,DNM
+2023-24,Georgia School for Innovation and the Classics,Exceeds,Meets,100,85,80,Meets
+2023-24,International Academy of Smyrna,DNM,Approaches,55,75,88,Meets
+2023-24,International Charter Academy of Georgia,Exceeds,Meets,90,95,92,Meets
+2023-24,International Charter School of Atlanta,Exceeds,Meets,80,100,95,Meets
+2023-24,Ivy Prep Academy at Kirkwood,Meets,Approaches,55,85,95,Meets
+2023-24,Liberation Academy,DNM,Approaches,85,75,62,DNM
+2023-24,Liberty Tech Charter School,Exceeds,Meets,100,95,85,Meets
+2023-24,Miles Ahead Charter School,DNM,Approaches,80,55,60,DNM
+2023-24,Northwest Classical Academy,Approaches,Meets,100,80,80,Meets
+2023-24,Odyssey Charter School,Approaches,Approaches,100,65,66,DNM
+2023-24,Pataula Charter Academy,Meets,Meets,90,95,100,Meets
+2023-24,PEACE Academy Charter,DNM,Approaches,75,45,62,DNM
+2023-24,Resurgence Hall Charter School,Exceeds,Meets,90,85,97,Meets
+2023-24,Resurgence Hall Middle Academy,Exceeds,Meets,90,85,93,Meets
+2023-24,RISE Preparatory Charter School,Varied Standards,Not Available*,,,51,DNM
+2023-24,SAIL School for Arts-Infused Learning,Varied Standards,Approaches,70,70,76,Approaches
+2023-24,Sankofa Montessori,Not Available,Approaches,75,85,77,Approaches
+2023-24,Scintilla Charter Academy,Meets,Meets,90,85,92,Meets
+2023-24,SLAM Academy of Atlanta,Varied Standards,Meets,90,85,82,Meets
+2023-24,Southwest Georgia STEM,Exceeds,Meets,100,85,81,Meets
+2023-24,Spring Creek Charter Academy,Meets,Meets,90,95,100,Meets
+2023-24,Statesboro STEAM Academy,DNM,Approaches,90,30,82,Meets
+2023-24,The Anchor School,Approaches,Approaches,80,70,95,Meets
+2023-24,Utopian Academy for the Arts Charter School,DNM,Approaches,,,,Approaches
+2023-24,Utopian Academy for the Arts Trilith,Exceeds,Meets,80,85,92,Meets
+2023-24,Yi Hwang Academy of Language Excellence,Exceeds,Approaches,100,50,92,Meets
+2023-24,Zest Preparatory Academy Charter School,DNM,Not Available*,,,73,Approaches
+2022-23,Academy for Classical Education,Meets,Meets,95,,78,Approaches
+2022-23,Amana Academy West Atlanta,Meets,Meets,85,,66,DNM
+2022-23,Atlanta Heights Charter School,Meets,Approaches,75,,52,DNM
+2022-23,Atlanta SMART Academy,Meets,Meets,90,,68,DNM
+2022-23,Atlanta Unbound Academy,Meets,Meets,85,,62,DNM
+2022-23,Baconton Community Charter School,Meets,Meets,100,,72,Approaches
+2022-23,BIA Charter School,Meets,Meets,90,,73,Approaches
+2022-23,Cherokee Charter Academy,Meets,DNM,55,,73,Approaches
+2022-23,Cirrus Academy Charter School,Meets,Meets,80,,64,DNM
+2022-23,Coweta Charter Academy,Meets,Approaches,75,,73,Approaches
+2022-23,DeKalb Brilliance Academy,Not Available,Meets,85,,61,DNM
+2022-23,DELTA STEAM Academy,Meets,Meets,85,,57,DNM
+2022-23,Destinations Career Academy of Georgia,DNM,Meets,95,,69,DNM
+2022-23,DuBois Integrity Academy,Meets,Meets,95,,67,DNM
+2022-23,Ethos Classical Charter School,Meets,Meets,100,,71,Approaches
+2022-23,Fulton Leadership Academy,Approaches,DNM,60,,86,Meets
+2022-23,Furlow Charter School,Meets,Meets,100,,80,Meets
+2022-23,Genesis Innovation Academy for Boys,Meets,Meets,85,,79,Approaches
+2022-23,Genesis Innovation Academy for Girls,Meets,Meets,85,,82,Meets
+2022-23,Georgia Connections Academy,Meets,Meets,100,,80,Meets
+2022-23,Georgia Cyber Academy,Meets,Meets,80,,79,Approaches
+2022-23,Georgia Fugees Academy,Meets,DNM,45,,58,DNM
+2022-23,Georgia School for Innovation and the Classics,Meets,Meets,100,,72,Approaches
+2022-23,International Academy of Smyrna,Meets,DNM,50,,78,Approaches
+2022-23,International Charter Academy of Georgia,Meets,Meets,95,,92,Meets
+2022-23,International Charter School of Atlanta,Meets,Meets,100,,80,Meets
+2022-23,Ivy Prep Academy at Kirkwood,Meets,DNM,65,,92,Meets
+2022-23,Liberty Tech Charter School,Meets,Meets,100,,92,Meets
+2022-23,Northwest Classical Academy,Meets,Meets,100,,74,Approaches
+2022-23,Odyssey Charter School,Meets,Meets,95,,65,DNM
+2022-23,Pataula Charter Academy,Meets,Meets,90,,96,Meets
+2022-23,Resurgence Hall Charter School,Meets,Meets,95,,96,Meets
+2022-23,Resurgence Hall Middle Academy,Meets,Meets,95,,92,Meets
+2022-23,SAIL School for Arts-Infused Learning,Approaches,Meets,95,,74,Approaches
+2022-23,Scintilla Charter Academy,Meets,Meets,95,,75,Approaches
+2022-23,SLAM Academy of Atlanta,Approaches,DNM,60,,77,Approaches
+2022-23,Southwest Georgia STEM,Meets,Meets,85,,92,Meets
+2022-23,Spring Creek Charter Academy,Meets,Meets,90,,92,Meets
+2022-23,Statesboro STEAM Academy,Meets,Meets,95,,59,DNM
+2022-23,Utopian Academy for the Arts Charter School,Approaches,Meets,80,,70,Approaches
+2022-23,Yi Hwang Academy of Language Excellence,Meets,Meets,100,,72,Approaches
+2021-22,Academy for Classical Education,Meets,Meets,95,,81,Meets
+2021-22,Atlanta Heights Charter School,Meets,DNM,60,,82,Meets
+2021-22,Atlanta SMART Academy,DNM,Meets,90,,50,DNM
+2021-22,Atlanta Unbound Academy,Meets,Meets,95,,88,Meets
+2021-22,Baconton Community Charter School,Meets,Meets,95,,80,Meets
+2021-22,BIA Charter School,Meets,Meets,95,,90,Meets
+2021-22,Cherokee Charter Academy,Approaches,Meets,80,,82,Meets
+2021-22,Cirrus Academy Charter School,Meets,Meets,95,,78,Approaches
+2021-22,Coweta Charter Academy,Meets,Approaches,75,,83,Meets
+2021-22,DELTA STEAM Academy,Meets,Meets,85,,72,Approaches
+2021-22,DuBois Integrity Academy,Meets,Meets,85,,91,Meets
+2021-22,Ethos Classical Charter School,Meets,Meets,95,,80,Meets
+2021-22,Fulton Leadership Academy,Approaches,DNM,60,,71,Approaches
+2021-22,Furlow Charter School,Meets,Meets,100,,91,Meets
+2021-22,Georgia Connections Academy,Meets,Meets,100,,79,Approaches
+2021-22,Georgia Fugees Academy,DNM,Meets,80,,80,Meets
+2021-22,Georgia Cyber Academy,Meets,Meets,100,,93,Meets
+2021-22,Genesis Innovation Academy for Boys,Meets,Meets,85,,92,Meets
+2021-22,Genesis Innovation Academy for Girls,Meets,Meets,85,,92,Meets
+2021-22,Georgia School for Innovation and the Classics,Meets,Meets,95,,72,Approaches
+2021-22,International Academy of Smyrna,Meets,Approaches,75,,78,Approaches
+2021-22,International Charter Academy of Georgia,Meets,Meets,80,,84,Meets
+2021-22,International Charter School of Atlanta,Meets,Meets,95,,87,Meets
+2021-22,Ivy Prep Academy at Kirkwood,Meets,DNM,50,,77,Approaches
+2021-22,Liberty Tech Charter School,Meets,Meets,95,,98,Meets
+2021-22,Northwest Classical Academy,Meets,Meets,100,,69,DNM
+2021-22,Odyssey Charter School,Meets,Meets,95,,81,Meets
+2021-22,Pataula Charter Academy,Meets,Meets,95,,96,Meets
+2021-22,Resurgence Hall Charter School,Meets,Meets,80,,73,Approaches
+2021-22,SAIL School for Arts-Infused Learning,DNM,DNM,65,,78,Approaches
+2021-22,Scintilla Charter Academy,Meets,Meets,95,,86,Meets
+2021-22,Southwest Georgia STEM,Meets,Meets,95,,87,Meets
+2021-22,SLAM Academy of Atlanta,DNM,DNM,45,,59,DNM
+2021-22,Spring Creek Charter Academy,Meets,Meets,90,,94,Meets
+2021-22,Statesboro STEAM Academy,Meets,Meets,100,,77,Approaches
+2021-22,Utopian Academy for the Arts Charter School,Meets,Meets,90,,75,Approaches
+2021-22,Yi Hwang Academy of Language Excellence,Meets,Meets,95,,87,Meets
+2020-21,Academy for Classical Education,Meets,Meets,95,,89,Meets
+2020-21,Atlanta Heights Charter School,Meets,DNM,65,,78,Approaches
+2020-21,Atlanta Unbound Academy,Meets,Meets,100,,71,Approaches
+2020-21,Baconton Community Charter School,Meets,Meets,100,,81,Meets
+2020-21,BIA Charter School,Meets,Meets,95,,93,Meets
+2020-21,Cherokee Charter Academy,DNM,Meets,95,,78,Approaches
+2020-21,Cirrus Academy Charter School,Does Not Meets Standards,Meets,85,,79,Approaches
+2020-21,Coweta Charter Academy,Meets,Meets,80,,83,Meets
+2020-21,DELTA STEAM Academy,Meets,Meets,100,,66,DNM
+2020-21,DuBois Integrity Academy,Meets,Meets,85,,98,Meets
+2020-21,Ethos Classical Charter School,Meets,Meets,85,,85,Meets
+2020-21,Fulton Leadership Academy,Meets,Meets,95,,68,DNM
+2020-21,Furlow Charter School,Meets,Meets,100,,80,Meets
+2020-21,Georgia Fugees Academy,Approaches,Meets,100,,80,Meets
+2020-21,Georgia Connections Academy,Meets,Meets,100,,96,Meets
+2020-21,Georgia Cyber Academy,Meets,Meets,100,,87,Meets
+2020-21,Genesis Innovation Academy for Boys,Meets,Meets,85,,84,Meets
+2020-21,Genesis Innovation Academy for Girls,Meets,Meets,85,,84,Meets
+2020-21,Georgia School for Innovation and the Classics,Meets,Meets,100,,84,Meets
+2020-21,International Academy of Smyrna,Meets,Approaches,70,,86,Meets
+2020-21,International Charter Academy of Georgia,Meets,Meets,95,,82,Meets
+2020-21,International Charter School of Atlanta,Meets,Meets,95,,98,Meets
+2020-21,Ivy Prep Academy at Kirkwood,Meets,DNM,65,,82,Meets
+2020-21,Liberty Tech Charter School,Meets,Meets,100,,94,Meets
+2020-21,Odyssey Charter School,Meets,Meets,100,,89,Meets
+2020-21,Pataula Charter Academy,Meets,Meets,95,,98,Meets
+2020-21,Resurgence Hall Charter School,Meets,Meets,95,,87,Meets
+2020-21,SAIL School for Arts-Infused Learning,Meets,Meets,90,,78,Approaches
+2020-21,Scintilla Charter Academy,Meets,Meets,95,,82,Meets
+2020-21,Southwest Georgia STEM,Meets,Meets,100,,87,Meets
+2020-21,SLAM Academy of Atlanta,Meets,Meets,95,,87,Meets
+2020-21,Spring Creek Charter Academy,Approaches,Meets,100,,98,Meets
+2020-21,Statesboro STEAM Academy,Meets,Meets,85,,76,Approaches
+2020-21,Utopian Academy for the Arts Charter School,Meets,Meets,95,,82,Meets
+2020-21,Yi Hwang Academy of Language Excellence,Meets,Meets,85,,75,Approaches
+2024-25,Atlanta SMART Academy,Exceeds,,90,85,90,
+2024-25,Liberty Tech Charter School,Exceeds,,95,80,92,
+2024-25,Northwest Classical Academy,Meets,,85,85,98,
+2024-25,SLAM Academy of Atlanta,Varied,,90,90,86,

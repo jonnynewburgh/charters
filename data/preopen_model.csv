@@ -1,0 +1,50 @@
+school_name,opening_year,is_replication,has_cmo,is_virtual,curriculum_type,grade_span,location_type,target_pop,enroll_yr1,enroll_yr2,enroll_yr3,enroll_yr4,enroll_growth_yr1_yr3,n_cpf_years,mean_fin_score,mean_acad_score,mean_ops_score,fin_yr1,fin_yr2,fin_yr3,fin_yr4,acad_yr1,acad_yr2,acad_yr3,acad_yr4,ops_yr1,ops_yr2,ops_yr3,ops_yr4,years_open_at_2324,ncessch
+Academy for Classical Education,2014,0,0,0,classical,ESMS,suburban,general,759,1130,1394,1541,1.837,4,94.4,81.2,85.5,,,,,,,,,,,,,10,130042004176
+Amana Academy West Atlanta,2022,1,0,0,project_based,ESMS,urban,general,166,206,,,,2,80.0,87.5,71.0,85.0,75.0,,,75,100,,,66.0,76.0,,,2,130026504428
+Atlanta Heights Charter School,2012,0,0,0,general,K12,urban,general,589,690,707,739,1.2,4,68.8,75.0,72.2,,,,,,,,,,,,,12,130022104021
+Atlanta SMART Academy,2019,0,0,0,STEM,ESMS,urban,general,,,123,209,,4,84.4,62.5,70.2,,,90.0,90.0,,,0,75,,,50.0,68.0,5,130025904374
+Atlanta Unbound Academy,2019,0,0,1,general,MSHS,urban,general,,86,190,241,,4,86.9,75.0,72.5,,100.0,95.0,85.0,,75,75,75,,71.0,88.0,62.0,5,130026104376
+Baconton Community Charter School,2000,0,0,0,general,K12,rural,general,,,,,,4,98.8,81.2,80.0,,,,,,,,,,,,,24,130369002416
+BIA Charter School,2017,0,0,0,project_based,ESMS,suburban,general,480,496,509,543,1.06,4,92.5,81.2,81.2,,,,95.0,,,,75,,,,93.0,7,130024204249
+Cherokee Charter Academy,2011,0,0,0,classical,ESMS,suburban,general,813,1003,1099,917,1.352,4,76.7,41.7,77.7,,,,,,,,,,,,,13,130023004051
+Cirrus Academy Charter School,2016,0,0,0,STEM,ESMS,suburban,general,467,438,430,514,0.921,4,81.9,83.3,75.2,,,,,,,,,,,,,8,130023904226
+Coweta Charter Academy,2010,0,0,0,general,ESMS,suburban,general,184,233,239,572,1.299,4,72.5,81.2,83.2,,,,,,,,,,,,,14,130022204007
+DeKalb Brilliance Academy,2022,0,0,0,project_based,ESMS,urban,general,171,255,,,,2,88.8,75.0,75.5,85.0,92.5,,,,75,,,61.0,90.0,,,2,130585104459
+DELTA STEAM Academy,2019,0,0,0,STEM,ESMS,urban,general,,90,274,292,,4,90.0,75.0,67.0,,100.0,85.0,85.0,,75,75,75,,66.0,72.0,57.0,5,130026204377
+Destinations Career Academy of Georgia,2023,0,1,1,career,MSHS,statewide,general,605,,,,,2,95.0,0.0,64.5,95.0,,,,,,,,60.0,,,,1,130585304460
+DuBois Integrity Academy,2016,0,0,0,general,ESMS,urban,general,669,696,771,807,1.152,4,88.8,68.8,86.2,,,,,,,,,,,,,8,130023704193
+Ethos Classical Charter School,2019,0,0,0,classical,ESMS,suburban,general,123,241,338,409,2.748,4,86.9,75.0,76.5,,85.0,95.0,100.0,,75,75,75,,85.0,80.0,71.0,5,130025504332
+Fulton Leadership Academy,2010,0,0,0,general,MSHS,urban,general,106,158,149,264,1.406,4,71.7,58.3,75.0,,,,,,,,,,,,,14,130021703961
+Furlow Charter School,2016,0,0,0,general,K12,rural,general,450,511,560,579,1.244,4,100.0,75.0,85.2,,,,,,,,,,,,,8,130462004197
+Genesis Innovation Academy for Boys,2017,0,0,0,STEM,MSHS,urban,boys,228,279,316,379,1.386,4,85.6,81.2,84.8,,,,85.0,,,,75,,,,84.0,7,130024804288
+Genesis Innovation Academy for Girls,2017,0,0,0,STEM,MSHS,urban,girls,172,276,332,359,1.93,4,86.2,81.2,85.5,,,,85.0,,,,75,,,,84.0,7,130024404272
+Georgia Connections Academy,2011,0,1,1,virtual,K12,statewide,general,598,2000,2994,3859,5.007,4,100.0,75.0,85.5,,,,,,,,,,,,,13,130022704031
+Georgia Cyber Academy,2014,0,1,1,virtual,K12,statewide,general,13659,13916,14319,14286,1.048,4,90.0,75.0,85.2,,,,,,,,,,,,,10,130023204148
+Georgia Fugees Academy,2019,0,0,0,project_based,MSHS,urban,refugee,,114,168,163,,4,75.6,41.7,70.2,,100.0,80.0,45.0,,50,0,75,,80.0,80.0,58.0,5,130026304378
+Georgia School for Innovation and the Classics,2016,0,0,0,STEM,K12,urban,general,635,722,718,708,1.131,4,96.9,81.2,77.0,,,,,,,,,,,,,8,130023804205
+International Academy of Smyrna,2011,0,0,0,language,ESMS,suburban,general,842,981,993,1006,1.179,4,65.0,56.2,82.5,,,,,,,,,,,,,13,130129003580
+International Charter Academy of Georgia,2018,0,0,0,language,ESMS,suburban,general,140,164,186,167,1.329,4,90.6,81.2,87.5,,,95.0,80.0,,,75,75,,,82.0,84.0,6,130025004325
+International Charter School of Atlanta,2016,0,0,0,language,ESMS,urban,general,552,637,733,789,1.328,4,95.0,81.2,90.0,,,,,,,,,,,,,8,130023404179
+Ivy Prep Academy at Kirkwood,2016,1,0,0,general,ESMS,urban,girls,417,512,509,491,1.221,4,62.5,75.0,86.5,,,,,,,,,,,,,8,130022604023
+Liberation Academy,2023,0,0,0,project_based,ESMS,urban,general,76,,,,,1,80.0,0.0,62.0,80.0,,,,0,,,,62.0,,,,1,130585704666
+Liberty Tech Charter School,2016,0,0,0,STEM,MSHS,suburban,general,278,415,416,412,1.496,5,96.0,85.0,92.2,,,,,,,,,,,,,8,130024104229
+Miles Ahead Charter School,2023,0,0,0,general,ESMS,urban,general,194,,,,,1,67.5,0.0,60.0,67.5,,,,0,,,,60.0,,,,1,130585604675
+Northwest Classical Academy,2021,0,0,0,classical,ESMS,suburban,general,505,640,728,,1.442,4,93.8,68.8,80.2,100.0,100.0,90.0,85.0,75,75,50,75,69.0,74.0,80.0,98.0,3,130026404424
+Odyssey Charter School,2017,0,0,0,arts,ESMS,suburban,general,358,351,348,332,0.972,4,93.1,68.8,75.2,,,,100.0,,,,75,,,,89.0,7,130002303482
+Pataula Charter Academy,2010,0,0,0,general,K12,rural,general,240,294,357,418,1.488,4,93.1,75.0,97.5,,,,,,,,,,,,,14,130021803964
+PEACE Academy Charter,2023,0,0,0,project_based,ESMS,urban,general,133,,,,,1,60.0,0.0,62.0,60.0,,,,0,,,,62.0,,,,1,130585504674
+Resurgence Hall Charter School,2017,0,0,0,STEM,ESMS,urban,general,115,183,276,328,2.4,4,89.4,81.2,88.2,,,,95.0,,,,75,,,,87.0,7,130024704283
+Resurgence Hall Middle Academy,2022,1,0,0,STEM,ESMS,urban,general,77,133,,,,2,91.2,87.5,92.5,95.0,87.5,,,75,100,,,92.0,93.0,,,2,130585204434
+RISE Preparatory Charter School,2023,0,0,0,general,ESMS,urban,general,457,,,,,1,,,51.0,,,,,,,,,51.0,,,,1,130586104678
+SAIL School for Arts-Infused Learning,2017,0,0,0,arts,ESMS,suburban,general,430,520,568,544,1.321,4,80.0,41.7,76.5,,,,90.0,,,,75,,,,78.0,7,130024504293
+Sankofa Montessori,2023,0,0,0,montessori,ES,urban,general,88,,,,,1,80.0,,77.0,80.0,,,,,,,,77.0,,,,1,130586004677
+Scintilla Charter Academy,2016,0,0,0,general,ESMS,rural,general,462,499,513,588,1.11,4,93.1,75.0,83.8,,,,,,,,,,,,,8,130023604192
+SLAM Academy of Atlanta,2018,0,0,0,arts,MSHS,urban,general,72,102,92,89,1.278,5,75.5,41.2,78.2,,,95.0,45.0,,,75,0,,,87.0,59.0,6,130025104306
+Southwest Georgia STEM,2016,0,0,0,STEM,ESMS,rural,general,87,203,353,366,4.057,4,93.1,81.2,86.8,,,,,,,,,,,,,8,130024304253
+Spring Creek Charter Academy,2019,0,0,0,general,ESMS,rural,general,280,340,376,413,1.343,4,93.1,68.8,96.0,,100.0,90.0,90.0,,50,75,75,,98.0,94.0,92.0,5,130025304349
+Statesboro STEAM Academy,2016,0,0,0,STEM,ESMS,rural,general,148,160,175,171,1.182,4,85.0,56.2,73.5,,,,,,,,,,,,,8,130000502626
+The Anchor School,2023,0,0,1,virtual,MSHS,statewide,general,86,,,,,1,75.0,50.0,95.0,75.0,,,,50,,,,95.0,,,,1,130585804676
+Utopian Academy for the Arts Charter School,2014,0,0,0,arts,ESMS,suburban,general,179,,269,251,1.503,4,88.3,50.0,75.7,,,,,,,,,,,,,10,130023304164
+Utopian Academy for the Arts Trilith,2023,1,0,0,arts,ESMS,suburban,general,68,,,,,1,82.5,100.0,92.0,82.5,,,,100,,,,92.0,,,,1,130585404662
+Yi Hwang Academy of Language Excellence,2019,0,0,0,language,ESMS,suburban,general,,106,208,301,,4,88.8,81.2,81.5,,85.0,95.0,100.0,,75,75,75,,75.0,87.0,72.0,5,130025704372
+Zest Preparatory Academy Charter School,2023,0,0,0,general,ESMS,urban,general,159,,,,,1,,0.0,73.0,,,,,0,,,,73.0,,,,1,130585904667
